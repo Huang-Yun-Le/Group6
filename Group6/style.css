@@ -1,0 +1,82 @@
+body {
+    margin: 0;
+    font-family: "Helvetica Neue", "DFKai-SB", "Arial", sans-serif;
+    background-color: #FFF8E7; /* 奶油杏色 */
+    color: #442A1F;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    background: #FAEFD7;
+    padding: 15px 40px;
+    border-bottom: 3px solid #E5C89A;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.navbar a {
+    margin-right: 40px;
+    text-decoration: none;
+    color: #5A3D1A;
+}
+
+.navbar a:hover {
+    color: #C07A32;
+}
+
+/* Title */
+.title {
+    font-size: 50px;
+    text-align: center;
+    padding: 30px 0;
+    font-weight: bold;
+    color: #6B4B2A;
+}
+
+/* White content area */
+.container-box {
+    width: 80%;
+    margin: auto;
+    padding: 40px;
+    border: 3px dashed #C5A67F;
+    border-radius: 15px;
+    text-align: center;
+    background: #FFFFFF;
+}
+
+/* dropdown */
+select {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: 2px solid #D8B891;
+    background: #FFEEC9;
+    font-size: 16px;
+    margin: 5px 10px;
+}
+
+/* Button */
+.btn {
+    padding: 15px 40px;
+    font-size: 26px;
+    background: #F2C87C;
+    border: none;
+    border-radius: 10px;
+    margin: 30px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #E0A958;
+}
+
+/* TextArea */
+textarea {
+    width: 80%;
+    height: 150px;
+    padding: 10px;
+    border-radius: 10px;
+    background: #FFF4DA;
+    border: 2px solid #D8B891;
+    font-size: 16px;
+}
