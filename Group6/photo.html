@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <title>Photo Repair</title>
+
+    <style>
+        body {
+            background-color: #FFF8E7;
+            font-family: "Helvetica Neue", Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Navbar */
+        .navbar {
+            display: flex;
+            background: #FAEFD7;
+            padding: 15px 40px;
+            border-bottom: 3px solid #E5C89A;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .navbar a {
+            margin-right: 40px;
+            text-decoration: none;
+            color: #5A3D1A;
+        }
+
+        .navbar a:hover {
+            color: #C07A32;
+        }
+
+        /* Title */
+        .title {
+            text-align: center;
+            font-size: 42px;
+            color: #D2691E;
+            font-weight: bold;
+            margin-top: 30px;
+        }
+
+        /* Main container centering */
+        .main-wrapper {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            margin-top: 40px;
+        }
+
+        /* Upload Box */
+        .upload-box {
+            width: 500px;
+            height: 350px;
+            background: white;
+            border-radius: 18px;
+            box-shadow: 0px 6px 25px rgba(0,0,0,0.12);
+            padding: 35px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Horizontal Select Row */
+        .select-row {
+            width: 85%;
+            margin: 30px auto;
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .select-row select {
+            flex: 1;
+            padding: 12px 15px;
+            border-radius: 12px;
+            border: 2px solid #D9B37C;
+            background: #FFF4DA;
+            font-size: 16px;
+        }
+
+        /* Section Title */
+        .section-title {
+            width: 80%;
+            margin: 20px auto 5px;
+            font-size: 22px;
+            color: #B45F06;
+            font-weight: bold;
+        }
+
+        /* Buttons */
+        .btn {
+            padding: 15px 35px;
+            background: #F4A460;
+            color: white;
+            border-radius: 12px;
+            font-size: 20px;
+            border: none;
+            cursor: pointer;
+            margin: 20px;
+        }
+
+        .btn:hover {
+            background: #D2691E;
+        }
+
+        .btn-area {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        /* Instrument area */
+        .instrument-area {
+            width: 80%;
+            margin: auto;
+            font-size: 18px;
+            line-height: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    <a href="Home.html">🏠 Home</a>
+    <a href="Photo.html">🖼️ Photo</a>
+</div>
+
+<!-- Title -->
+<div class="title">AI Musical Heritage Reconstruction</div>
+
+<!-- Upload Section -->
+<div class="main-wrapper">
+    <div class="upload-box">
+        <p style="font-size: 20px; font-weight: bold; color:#6B4B2A;">📷 請上傳樂譜圖片</p>
+
+        <!-- ⬅⬅⬅ 補上 id="photoInput" -->
+        <input id="photoInput" type="file" style="margin-top: 20px;">
+
+        <!-- ⬅⬅⬅ 顯示檔名 -->
+        <p id="fileName" style="margin-top:10px; color:#555;">未選擇檔案</p>
+    </div>
+</div>
+
+<!-- 3 Select -->
+<div class="select-row">
+    <select id="era">
+        <option value="">年代</option>
+        <option>Baroque（1600–1750）</option>
+        <option>Classical（1750–1820）</option>
+        <option>Romantic（1820–1910）</option>
+        <option>Impressionism（1890–1930）</option>
+        <option>20th Century（1900–2000）</option>
+        <option>Modern / Contemporary</option>
+    </select>
+
+    <select id="composer">
+        <option value="">作曲家</option>
+        <option>Bach</option>
+        <option>Mozart</option>
+        <option>Beethoven</option>
+        <option>Chopin</option>
+        <option>Debussy</option>
+        <option>Stravinsky</option>
+        <option>Unknown</option>
+    </select>
+
+    <select id="style">
+        <option value="">音樂風格</option>
+        <option>Symphony</option>
+        <option>Concerto</option>
+        <option>Chamber Music</option>
+        <option>Opera</option>
+        <option>Piano Piece</option>
+        <option>String Quartet</option>
+    </select>
+</div>
+
+<!-- Instruments -->
+<div class="section-title">🎼 樂器選擇</div>
+
+<div class="instrument-area">
+    <strong>🎻 弦樂</strong><br>
+    <label><input type="checkbox"> Violin</label>
+    <label><input type="checkbox"> Viola</label>
+    <label><input type="checkbox"> Cello</label>
+    <label><input type="checkbox"> Double Bass</label>
+    <label><input type="checkbox"> Harp</label>
+    <br><br>
+
+    <strong>🎷 木管</strong><br>
+    <label><input type="checkbox"> Flute</label>
+    <label><input type="checkbox"> Clarinet</label>
+    <label><input type="checkbox"> Oboe</label>
+    <label><input type="checkbox"> Bassoon</label>
+    <label><input type="checkbox"> Saxophone</label>
+    <br><br>
+
+    <strong>🎺 銅管</strong><br>
+    <label><input type="checkbox"> Trumpet</label>
+    <label><input type="checkbox"> Trombone</label>
+    <label><input type="checkbox"> French Horn</label>
+    <label><input type="checkbox"> Tuba</label>
+    <br><br>
+
+    <strong>🥁 打擊</strong><br>
+    <label><input type="checkbox"> Timpani</label>
+    <label><input type="checkbox"> Snare Drum</label>
+    <label><input type="checkbox"> Bass Drum</label>
+    <label><input type="checkbox"> Marimba</label>
+    <label><input type="checkbox"> Xylophone</label>
+    <br><br>
+
+    <strong>🎹 鍵盤</strong><br>
+    <label><input type="checkbox"> Piano</label>
+    <label><input type="checkbox"> Organ</label>
+    <label><input type="checkbox"> Celesta</label>
+</div>
+
+<!-- Buttons -->
+<div class="btn-area">
+    <button class="btn" type="button" onclick="location.href='Result.html'">修復</button>
+    <button class="btn" type="button" onclick="clearAll()">清空</button>
+</div>
+
+<script>
+    // 顯示檔名
+    document.getElementById("photoInput").addEventListener("change", function () {
+        document.getElementById("fileName").innerText =
+            this.files.length > 0 ? this.files[0].name : "未選擇檔案";
+    });
+
+    // 清空功能
+    function clearAll() {
+        document.getElementById("era").value = "";
+        document.getElementById("composer").value = "";
+        document.getElementById("style").value = "";
+        document.getElementById("photoInput").value = "";
+        document.getElementById("fileName").innerText = "未選擇檔案";
+
+        document.querySelectorAll("input[type=checkbox]").forEach(cb => cb.checked = false);
+    }
+</script>
+
+</body>
+</html>
